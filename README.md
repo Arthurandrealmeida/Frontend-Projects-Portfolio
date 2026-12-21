@@ -2,10 +2,10 @@
 
 A visual collection of front-end projects focused on responsive layouts, product storytelling, and motion design.
 
-| Project | Description | Technologies | Live Demo |
+| Project | Description | Technologies | Preview |
 | --- | --- | --- | --- |
-| [LEGEND Tuning](#legend-tuning) | Cinematic concept for an automotive tuning studio, built around a Supra color transformation. | GSAP | Not verified |
-| [Audira](#audira) | Headphone product landing page with a motion-led showcase. | GSAP | Not verified |
+| [LEGEND Tuning](#legend-tuning) | Cinematic automotive landing page featuring an interactive Supra color transformation. | GSAP | [Watch preview](Assets/legend-tuning-motion.gif) |
+| [Audira](#audira) | Headphone landing page featuring product-focused animations and motion design. | GSAP | [Watch preview](Assets/audira.gif) |
 
 ## LEGEND Tuning
 
@@ -27,4 +27,6 @@ A headphone landing page that pairs oversized typography with product imagery an
 
 This repository contains gallery documentation and visual previews, not the application source. The previews above can be viewed directly on GitHub.
 
-**Portfolio:** [Arthur Andre Almeida Santos](https://github.com/Arthurandrealmeida)
+Created by Arthur Andre Almeida Santos.
+
+[Portfolio](https://portifolio-arthur.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/arthur-andr%C3%A9-34b22b42a/)
