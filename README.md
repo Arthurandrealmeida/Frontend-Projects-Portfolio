@@ -1,80 +1,30 @@
-# 🌐 Web Projects Collection
+# Frontend Projects Portfolio
 
-This repository is a curated collection of complete web projects I developed while studying front-end development and user interface design.
+A visual collection of front-end projects focused on responsive layouts, product storytelling, and motion design.
 
-Each project is fully finished, responsive and deployed, representing my evolution building real websites from scratch.
+| Project | Description | Technologies | Live Demo |
+| --- | --- | --- | --- |
+| [LEGEND Tuning](#legend-tuning) | Cinematic concept for an automotive tuning studio, built around a Supra color transformation. | GSAP | Not verified |
+| [Audira](#audira) | Headphone product landing page with a motion-led showcase. | GSAP | Not verified |
 
----
+## LEGEND Tuning
 
-## 🎯 Purpose of this Repository
+An automotive studio concept that uses dramatic lighting and editorial layouts to frame a Supra transforming from black to orange. The GSAP sequence makes the color change the centerpiece of the page.
 
-Instead of keeping dozens of small repositories, this repo gathers my main **complete website projects** in one place as a portfolio of front-end work.
+![LEGEND Tuning cover featuring a Toyota Supra in a cinematic studio scene](Assets/legend-tuning-cover.jpg)
 
-The focus of these projects includes:
+[Watch the Supra transformation (GIF, 6.9 MB)](Assets/legend-tuning-motion.gif)
 
-- Modern UI and animations
-- Responsive layouts
-- Landing pages and institutional websites
-- Interactive components
-- Realistic website structures
+## Audira
 
----
+A headphone landing page that pairs oversized typography with product imagery and GSAP animation.
 
-## 🚀 Projects
+![Audira landing page showing brown headphones over the Portuguese headline Harmonia Moderna](Assets/%7BB1830533-DAB1-40DD-ABAF-9298939433E7%7D.png)
 
-<details>
-<summary><strong>1. Audira</strong></summary>
+[Watch the Audira page in motion (GIF, 25 MB)](Assets/audira.gif)
 
-### Description
-Headphones Website using GSAP animation
+## About this collection
 
-<img src="Assets/audira.gif" width="800">
+This repository contains gallery documentation and visual previews, not the application source. The previews above can be viewed directly on GitHub.
 
-<img src="Assets/{B1830533-DAB1-40DD-ABAF-9298939433E7}.png" width="600">
-
-</details>
-
----
-
-<details>
-<summary><strong>2. LEGEND Tuning</strong></summary>
-
-### Description
-A cinematic concept website for a tuning studio, featuring a GSAP-powered Supra transformation from black to orange, dramatic lighting, and editorial details.
-
-<img src="Assets/legend-tuning-motion.gif" width="640" alt="Animated preview of the Supra transforming from black to orange">
-
-<img src="Assets/legend-tuning-cover.jpg" width="800" alt="LEGEND Tuning cinematic Supra cover image">
-
-</details>
-
----
-
-<details>
-<summary><strong>3. Project Name</strong></summary>
-
-### Description
-Short explanation of the website.
-
-🔗 Live demo: LINK_AQUI
-
-<img src="SCREENSHOT" width="600">
-
-</details>
-
----
-
-## 🛠️ Technologies Used
-
-- HTML
-- CSS
-- JavaScript
-- React
-- Tailwind
-- GitHub Pages
-
----
-
-## 👨‍💻 Author
-
-Arthur Andre Almeida Santos
+**Portfolio:** [Arthur Andre Almeida Santos](https://github.com/Arthurandrealmeida)
